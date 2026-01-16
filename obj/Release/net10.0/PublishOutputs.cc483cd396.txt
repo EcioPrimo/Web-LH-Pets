@@ -1,0 +1,13 @@
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\PROJETO_Lh.exe
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\appsettings.json
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\PROJETO_Lh.dll
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\PROJETO_Lh.deps.json
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\PROJETO_Lh.runtimeconfig.json
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\PROJETO_Lh.pdb
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\System.Data.SqlClient.dll
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\runtimes\win-arm64\native\sni.dll
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\runtimes\win-x64\native\sni.dll
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\runtimes\win-x86\native\sni.dll
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Sap\Desktop\Atividade\PROJETO_Lh\bin\Release\net10.0\publish\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
